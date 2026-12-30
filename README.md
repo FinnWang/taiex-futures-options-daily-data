@@ -3,7 +3,7 @@
 Daily end-of-day positioning metrics for TAIEX futures (TX, MTX, TMF) and TAIEX options (TXO), compiled by [Triple F](https://finnfinfusion.com/daily).
 台指期貨與選擇權的每日盤後籌碼指標，涵蓋 2025-10-22 至 2026-12-29。
 
-- Website / 網站：https://finnfinfusion.com/daily
+- Website / 網站：https://finnfinfusion.com（每日盤後整理 https://finnfinfusion.com/daily）
 - MCP server for AI assistants / AI 查詢介面：https://finnfinfusion.com/developers
 
 ## Files / 檔案
